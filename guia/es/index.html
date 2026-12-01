@@ -1,19 +1,20 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="es"><head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dream-RSI — Aprender a descubrir | ARCKHÉ</title>
 <meta name="description" content="Entiende Dream-RSI mediante figuras originales, resultados contextualizados y un plan educativo: cómo los agentes aprenden a elegir mejores experimentos.">
-<link rel="canonical" href="https://linnoff88-dev.github.io/
-<meta property="og:title" content="Dream-RSI — Aprender a descubrir"><meta property="og:description" content="El historial de experimentos se convierte en un laboratorio a mejorar las decisiones de investigación."><meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:image" content="https://linnoff88-dev.github.io/
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-google-rsi/
+<meta property="og:title" content="Dream-RSI — Aprender a descubrir"><meta property="og:description" content="El historial de experimentos se convierte en un laboratorio a mejorar las decisiones de investigación."><meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-google-rsi/
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -42,7 +43,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -71,7 +72,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -88,7 +89,7 @@
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
 
 /* Extensões de conteúdo e acessibilidade; base ARCKHÉ preservada. */
-:root{--paper:#fff;--ink:#222;--focus:#f0c070}body.light{--focus:#805000;--amb:#966014}
+:root{--paper:#fff;--ink:#222;--focus:#aa85b1}body.light{--focus:#805000;--amb:#966014}
 body.light .btn:not(.ghost),body.light .step .b{color:var(--paper)}
 nav{background:var(--bg)}nav .wrap{gap:14px}nav .links{gap:14px}nav .brand{white-space:nowrap}
 :focus-visible{outline:3px solid var(--focus);outline-offset:5px}section{scroll-margin-top:72px}
@@ -105,7 +106,7 @@ details{border-bottom:1px solid var(--line);padding:18px 0}summary{font-family:S
 @media(max-width:1060px){nav .links a.sec{display:none}}@media(max-width:600px){nav .wrap{height:auto;min-height:66px;gap:10px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}nav .brand{font-size:.84rem}nav .ARCKHÉ,nav .pro{font-size:.73rem}nav .links{gap:8px}nav .btn{font-size:.75rem}nav .sep{display:none}.bench,.two-col{grid-template-columns:1fr}.bench{padding:20px}.phase{flex-direction:column;gap:4px}.phase .tag{flex:auto}section{padding:44px 0}h1{text-wrap:balance}.hero .wrap{gap:28px}.step{gap:12px;grid-template-columns:38px 1fr}.step .b{width:38px;height:38px}.wrap{padding-left:18px;padding-right:18px}.sources{padding-left:22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{nav,.cta,.quiz,.bench{display:none}body{background:white;color:black}section{break-inside:avoid}.mut,figcaption{color:#444}}
 .language{white-space:nowrap;font-size:.78rem;color:var(--mut)}.language a{color:var(--mut)}.language a.on{color:var(--amb);font-weight:700}
-</style><link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/ rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/ rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/ rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/
+</style><link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-google-rsi/ rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-google-rsi/ rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-google-rsi/ rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/arckhe-google-rsi/
 </head><body>
 <!-- THESIS: tornar decisões de pesquisa compreensíveis por evidência visual.
 OWN-WORLD: template ARCKHÉ preservado; fundo escuro, âmbar, Sora/Inter, figuras científicas em papel branco.
@@ -114,7 +115,7 @@ FIRST VIEWPORT: tese à esquerda, figura original do método à direita; CTA a o
 FORM: landing+guia explicitamente prescrita por projetos-landing-guia; sem sorteio de identidade.
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md -->
 <a class="skip" href="#conteudo">Saltar al contenido</a>
-<nav aria-label="Navegación principal"><div class="wrap"><a class="brand" href="../">◈ Dream-RSI</a><span class="sep">|</span><span class="clubpro"><a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">–</span><a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a></span><div class="links"><span class="language"><a href="../">PT</a> · <a class="on" href="./">ES</a> · <a href="../en/">EN</a></span><a class="sec" href="#guia">Entender</a><a class="sec" href="#resultados">Evidencias</a><a class="sec" href="#plano">El proyecto</a><button class="tgl" id="themeToggle" aria-label="Activar tema claro" title="Cambiar tema">☀</button><a class="btn ghost" href="https://github.com/linnoff88-dev/google-rsi">GitHub ↗</a></div></div></nav>
+<nav aria-label="Navegación principal"><div class="wrap"><a class="brand" href="../">◈ Dream-RSI</a><span class="sep">|</span><span class="clubpro"><a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">–</span><a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a></span><div class="links"><span class="language"><a href="../">PT</a> · <a class="on" href="./">ES</a> · <a href="../en/">EN</a></span><a class="sec" href="#guia">Entender</a><a class="sec" href="#resultados">Evidencias</a><a class="sec" href="#plano">El proyecto</a><button class="tgl" id="themeToggle" aria-label="Activar tema claro" title="Cambiar tema">☀</button><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-google-rsi">GitHub ↗</a></div></div></nav>
 <header class="hero" id="top"><div class="wrap"><div><h1>La IA puede aprender a <span class="amb">investigar mejor.</span></h1><p class="lead">Dream-RSI convierte el historial de experimentos en un entorno de replay a ayudar a elegir mejores rutas de investigación.</p><div class="cta"><a class="btn" href="#guia">Entender la idea ↓</a><a class="btn ghost" href="#plano">Ver el plan educativo</a></div><p class="meta">Guía independiente de ARCKHÉ · Fuentes consultadas el 19 sep. 2026<br>Lectura introductoria · Figuras originales de los autores</p></div><figure><a href="../assets/fig1-overview.png" target="_blank" rel="noopener"><img src="../assets/fig1-overview.png" width="1380" height="620" alt="Figura original: explorar con un agente, registrar el árbol, simular políticas y volver a explorar."></a><figcaption>El ciclo de investigación de Dream-RSI. Figura 1, Zheng et al. (2026). <a href="https://www.dream-rsi.com/">Fuente original ↗</a></figcaption></figure></div></header>
 <main id="conteudo">
 <div class="wrap"><div class="toc" aria-label="En esta página"><a href="#fluxo">El ciclo</a><a href="#exemplos">Figuras originales</a><a href="#resultados">Resultados</a><a href="#limites">Límites</a><a href="#plano">Plan educativo</a><a href="#fontes">Fuentes</a></div></div>
@@ -149,7 +150,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 <p><a class="btn" href="../../docs/PLANO-EDUCATIVO.md">Abrir el plan completo</a> <a class="btn ghost" href="../../docs/ANALISE.md">Leer el análisis del material</a></p>
 </div></section>
 <section id="fontes"><div class="wrap"><h2>Ve a la fuente. Comprueba los detalles.</h2><p class="sub">Las referencias primarias respaldan las afirmaciones. El video es el punto de partida editorial; la imagen adjunta no se usa como evidencia científica.</p><ol class="sources"><li><a href="https://www.dream-rsi.com/">Sitio original de Dream-RSI</a><small>Presentación del método, demostración y origen de las cinco figuras de esta página.</small></li><li><a href="https://arxiv.org/html/2609.14858v1">Zheng et al. — Dream-RSI: Recursive Self-Improvement through Evolving Worlds</a><small>arXiv:2609.14858v1 · 14 de septiembre de 2026. Método, tablas, ablaciones y prompts.</small></li><li><a href="https://github.com/zhengkid/Dream-RSI">Repositorio de los autores</a><small>Estado del código, instrucciones de cita y plan de publicación.</small></li><li><a href="https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/">AlphaEvolve — Google DeepMind</a><small>Fuente del resultado del 0,7 % en la gestión de recursos computacionales.</small></li><li><a href="https://www.youtube.com/watch?v=thR9_VYJiQo">Video: «Google ha vuelto...»</a><small>Origen del resumen proporcionado a este proyecto; análisis basado en el texto recibido y su comparación con las fuentes primarias.</small></li></ol><p class="mut">Figuras: Zheng et al. / Dream-RSI, conservadas sin traducción superpuesta. Los créditos y las URL de origen están en <a href="../../fontes/imagens.json">registro de imágenes</a>. Los derechos pertenecen a sus respectivos titulares. Los comentarios y las actividades son contenido educativo de ARCKHÉ.</p></div></section>
-</main><footer><div class="wrap"><p><strong>Dream-RSI · Aprender a descubrir</strong></p><p>Proyecto educativo independiente · v1.0.0 · Septiembre de 2026</p><p><a href="https://github.com/linnoff88-dev/google-rsi">Código y materiales</a> · <a href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a> · <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener">ARCKHÉ.PRO</a></p></div></footer>
+</main><footer><div class="wrap"><p><strong>Dream-RSI · Aprender a descubrir</strong></p><p>Proyecto educativo independiente · v1.0.0 · Septiembre de 2026</p><p><a href="https://github.com/linnoff88-dev/arckhe-google-rsi">Código y materiales</a> · <a href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a> · <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener">ARCKHÉ.PRO</a></p></div></footer>
 <script>
 (()=>{const toggle=document.getElementById('themeToggle');function theme(light){document.body.classList.toggle('light',light);toggle.textContent=light?'☾':'☀';toggle.setAttribute('aria-label',light?'Ativar tema escuro':'Activar tema claro');toggle.setAttribute('aria-pressed',String(light));}try{theme(localStorage.getItem('google-rsi-theme')==='light');}catch{theme(false);}toggle.addEventListener('click',()=>{const light=!document.body.classList.contains('light');theme(light);try{localStorage.setItem('google-rsi-theme',light?'light':'dark');}catch{}});
 const data={pro:[550,317,'3.587,1','2.931,0'],flash:[3200,1879,'2.516,7','2.350,6']};document.getElementById('modelo').addEventListener('change',e=>{const [fixed,dream,oldTime,newTime]=data[e.target.value];document.getElementById('fixedValue').textContent=fixed.toLocaleString('es-ES')+' llamadas';document.getElementById('dreamValue').textContent=dream.toLocaleString('es-ES')+' llamadas';document.getElementById('dreamBar').style.width=(100*dream/fixed)+'%';document.getElementById('economia').textContent=(100*(1-dream/fixed)).toLocaleString('es-ES',{minimumFractionDigits:1,maximumFractionDigits:1})+'% menos llamadas de descubrimiento.';document.getElementById('runtime').textContent='Tiempo medio final: de '+oldTime+' a '+newTime+' ms.';});
