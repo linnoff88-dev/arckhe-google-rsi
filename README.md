@@ -1,4 +1,4 @@
-[![arckhe-google-rsi — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-google-rsi/)
+[![arckhe-google-rsi — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-google-rsi/guia/index.html)
 
 # Dream-RSI — Aprender a descobrir
 
@@ -6,7 +6,7 @@
 
 Projeto educativo independente ARCKHÉ AI sobre como históricos de experimentos podem orientar melhores estratégias de pesquisa em IA.
 
-**[Abrir landing + guia](https://linnoff88-dev.github.io/arckhe-google-rsi/guia/)** · [Plano educativo](docs/PLANO-EDUCATIVO.md) · [Análise das fontes](docs/ANALISE.md)
+**[Abrir landing + guia](https://linnoff88-dev.github.io/arckhe-google-rsi/guia/index.html)** · [Plano educativo](docs/PLANO-EDUCATIVO.md) · [Análise das fontes](docs/ANALISE.md)
 
 ## O que existe
 
