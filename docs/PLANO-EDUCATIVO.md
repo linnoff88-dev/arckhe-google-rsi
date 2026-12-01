@@ -97,6 +97,6 @@ Rubrica de 0 a 2 pontos em cinco critérios: definiçêo do problema; comparaç�
 
 ## Publicaçêo e manutençêo
 
-Repo `linnoff88-dev/google-rsi`; guia em `guia/index.html`; imagens locais em `guia/assets`; documentaçêo em `docs`. GitHub Pages da raiz, URL `/google-rsi/guia/`. Portal: categoria **projeto com guia**, nêo curso concluído. Derivados de busca e PRO regenerados dos catálogos, sem ediçêo manual.
+Repo `linnoff88-dev/google-rsi`; guia em `guia/index.html`; imagens locais em `guia/assets`; documentaçêo em `docs`. GitHub Pages da raiz, URL `/arckhe-google-rsi/guia/`. Portal: categoria **projeto com guia**, nêo curso concluído. Derivados de busca e PRO regenerados dos catálogos, sem ediçêo manual.
 
 A cada revisêo: registrar data, fontes alteradas e afirmações afetadas em CHANGELOG; atualizar todos os marcadores de versêo juntos. A versêo atual é 1.0.0.
