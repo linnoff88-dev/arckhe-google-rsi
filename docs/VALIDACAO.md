@@ -26,7 +26,7 @@ O vídeo nêo foi retranscrito; foi analisado o resumo integral fornecido e conf
 - GitHub Pages: execuçêo `35444406211` concluída com sucesso; guia, cinco figuras, capa, análise e plano responderam HTTP 200.
 - Portal: commit `eb343dc`, push em `NeiMaldaner/portal`.
 - Buscas: commit `fd6c290`, push em `linnoff88-dev/ARCKHÉbuscas` pelo remoto correto `ARCKHÉbuscas` (o `origin` desse clone aponta para outro repo).
-- PRO: commit `747329f`, push em `linnoff88-dev/ARCKHÉpro`.
+- PRO: commit `747329f`, push em `linnoff88-dev/ARCKHÉ AI`.
 - Base gerada: 18.277 itens, com 277 cursos, 235 projetos, 157 páginas wiki, 2.457 resumos, 12.312 clips, 1.393 lives, 6 itens Telegram e 1.440 prompts. Nenhum ID anterior removido; um novo ID adicionado.
 - Classificaçêo confirmada para `projeto:google-rsi-guia`; 100% dos cursos/projetos classificados. O normalizador inclui o segmento `guia` no ID.
 - Os 41 testes do content-base passaram. Somados aos 9 do portal: 50 testes, além das verificações de navegador e TypeScript.
